@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+logs/*.jsonl
+workspace/*
+!workspace/.gitkeep
+.pytest_cache/
